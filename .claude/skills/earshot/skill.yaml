@@ -1,0 +1,5 @@
+name: earshot
+title: Earshot
+description: Generate and build sound effects in code from plain-word descriptions with a local CPU-only tool, and describe or match sounds for video and interface work.
+category: Creation
+include_in_prompt: false
