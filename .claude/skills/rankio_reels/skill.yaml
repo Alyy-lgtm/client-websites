@@ -1,0 +1,26 @@
+name: rankio_reels
+title: RANKIO Reels
+description: Build a RANKIO Instagram reel with approved stills, separated composition zones and a settled frame audit before delivery.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/MEMORY.md
+  - 1e8c94de
+  - a99ef2cb
+  - ed39bef3
+  - 0d1a8edc
+  - 1cfad044
+  - 51233d00
+  - 91be18fb
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, RANKIO reel deliveries show zero user caught overlap, merged letter, cropped card or bottom caption defects and reach approval in fewer versions than the Reel 3 v1 to v4 sequence. If no RANKIO reel is produced in the window the result is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: Reel 3 repeated the same avoidable defects across versions. The v1 flop at 1e8c94de used baked stills with push in at motion 4.8 against the Reel 1 baseline of 13.1, a cluttered cutout stage read creepy at a99ef2cb, v2 was rejected at ed39bef3 for bottom captions, wrong fonts and wrong mascot placement, and v3 was rejected at 0d1a8edc and 1cfad044 for merged letters, overlapping zones and a cropped card despite claimed quality checks. The locks that fixed these issues live only in ~/MEMORY.md, while skill search shows no RANKIO reel skill and the closest matches are the generic unmanaged motionmaxxing and hyperframes skills plus the narrow mascot_cutout_repair skill. This managed skill turns the proven Reel 1 grammar, zone separation, type rules and settled frame audit into a reusable method, with stills approval first as required at 51233d00 and 91be18fb.
+  review_after: 2027-01-09T18:17:31.100908+00:00
+  reviewed_at: 2026-12-10T18:17:31.100908+00:00
+  run_id: sirun_f5ac1a7a59de467796e0fea508b9d153

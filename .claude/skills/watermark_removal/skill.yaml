@@ -1,0 +1,25 @@
+name: watermark_removal
+title: Watermark Removal
+description: Remove a fixed watermark from a supplied video so cleanly it reads as if it was never there, with the video, sound and on-screen text otherwise untouched.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:59ca86f8-f231-45e4-95d2-9300fd247aa7
+  - message:6a4c75ac-7e5a-44b5-97a9-ec83534317ef
+  - message:874a4fb7-468e-42be-88a7-434a61c03e2c
+  - message:5a1b40ca-22bf-4d65-ab70-0f94963d8dfb
+  - ~/workspace/custom-skills/watermark_removal/history.md
+  - ~/workspace/RicksClips/ranking-uncanny-strength-cousin/WORKLOG.md
+  - message:assistant-msg-01a2a530-38b9-7a72-b3a6-d34ca2e44d09
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days every watermark removal leaves zero trace of the watermark at 2x zoom on every checked background, uses LaMa for semi-transparent text and Telea for opaque text, keeps the video duration and the audio bit-identical to the source, leaves the heading, list and source captions untouched, and draws no user report of a ghost letter, smudge band or missing audio tail. If no watermark removal happens in the window the result is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: 'Cousin watermark removals proved the pipeline: a small white PEPERANKER text and a semi-transparent MrPurifiedWater text, both fixed at the bottom of 720 by 1280 ranking videos, both verified at 2x zoom on many backgrounds with audio MD5 matched to the source. The first Sharpness removal passed the 2x check yet Alyy saw burn and shadow marks on his phone, and the Snowball job proved LaMa clears semi-transparent text where Telea left a ghost, with the mask dilated about 14px past the glyph core. The jobs also surfaced the same failure forms: rough watermark boxes were wrong on both axes, a glyph-hugging mask seeded a black blob, a donor shift shorter than the band copied the watermark back, a bool mask silently returned the input unchanged, and a -shortest encode trimmed the audio. Skill search shows no watermark removal skill, and the closest matches are the private ranking inpaint rules, which cover burned-in lists inside a countdown build, not a fixed watermark on a supplied video. This skill turns the proven temporal-median mask, Telea for opaque text, LaMa for semi-transparent text, detail transfer and grain pipeline into a reusable method. The Dec 24 Uncanny Strength job added the fifth removal and the median-thresholding fix: temporal spread fails when the backgrounds in the band are often static, so the core is measured from the median by thresholding bright pixels plus dark-outline components instead.'
+  review_after: 2027-01-23T02:41:00.000000+00:00
+  reviewed_at: 2026-12-24T02:41:00.000000+00:00
+  run_id: sirun_20261224_watermark_uncanny
