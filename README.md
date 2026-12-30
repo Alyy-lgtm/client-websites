@@ -1,7 +1,7 @@
 # Client Websites — every skill, tool, and instruction, no compromises
 
 A repo that collects **everything needed to build professional, classy,
-fully-optimized websites for clients** — all 34 skills, the 5 design tools,
+fully-optimized websites for clients** — all 35 skills, the 5 design tools,
 and the master instruction that Claude must follow **all** of them — so a
 client website is never a compromise.
 
@@ -19,14 +19,15 @@ website's own requirements.
 | Folder / file | What it is |
 |---|---|
 | `CLAUDE.md` | **Read first.** The master instruction: use EVERY skill, no skipping, no compromise. Plus the hard rules (no fake content, no AI slop). |
-| `.claude/skills/` | 34 skills — website design, website building, and workflow skills. Claude Code reads `SKILL.md` files from here automatically and uses them by name. |
+| `.claude/skills/` | 35 skills — website design, website building, and workflow skills. Claude Code reads `SKILL.md` files from here automatically and uses them by name. |
 | `tools/design-tools.md` | The 5 design tools — what each one is, and how to use it. |
 | `tools/website-design-skills.md` | 3 design skills + 2 tools from the video — Emil Kowalski, Impeccable, Taste (247), Figma MCP, Playwright. |
 
-## The skills (34)
+## The skills (35)
 
-**Website design (6):** `ui-skills`, `ui-ux-pro-max`, `hallmark`,
-`unslop`, `motionsites-web-builder`, `design_system_extraction`.
+**Website design (7):** `ui-skills`, `ui-ux-pro-max`, `hallmark`,
+`unslop`, `motionsites-web-builder`, `design_system_extraction`,
+`website_verification`.
 
 **Website build & motion:** `motionmaxxing`, `hyperframes`,
 `stage-type-motion`, `orbital`, `3dviz-pro-max`, `arena_html_animation_render`.

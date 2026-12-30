@@ -5,7 +5,7 @@ instruction set. There is one rule above all others:
 
 ## THE RULE: Use EVERY skill. No skipping. No compromise.
 
-`.claude/skills/` holds 34 skills — website design, website building, and
+`.claude/skills/` holds 35 skills — website design, website building, and
 workflow skills. When you build a website, you MUST use every skill that
 applies to that website. Each skill is a switch — turn them all
 on. Do not pick the easy ones. Do not skip the hard ones. Do not say a skill
@@ -39,12 +39,18 @@ paying clients. Nothing is compromised.**
    work is planned, built, checked, and finished.
 5. **Build the website** — design first, then build, then verify. Real
    content only (see the hard rules below).
-6. **Verify with `verification-before-completion`.** Check the finished
-   website at real widths, on a real phone view, against every applicable
-   skill. If a skill has no visible effect, the website is not finished.
+6. **Verify with `website_verification` and
+   `verification-before-completion`.** Check the finished website at real
+   widths, on a real phone view, against every applicable skill. If a skill
+   has no visible effect, the website is not finished.
 
 ## Hard rules — never break these, for any client
 
+- **Do NOT copy RANKIO's look or services.** The skills in this repo are
+  methods, not a template. Never use RANKIO's Honey Gold / cheetah theme,
+  its "Be Seen. Be Chosen." tagline, its prices ($349 / $749 / $1,899), or
+  its service pages for a client. Build each client website to ITS OWN
+  brand, ITS OWN look, and ITS OWN services.
 - **No fake anything.** No invented results, reviews, testimonials, metrics,
   clients, numbers, or awards. Real content only — the client's real content.
   If content is missing, leave a clearly marked placeholder for the client
