@@ -5,9 +5,9 @@ instruction set. There is one rule above all others:
 
 ## THE RULE: Use EVERY skill. No skipping. No compromise.
 
-`.claude/skills/` holds 43 skills — website design, website building,
-video, and workflow skills. When you build a website, you MUST use every
-skill that applies to that website. Each skill is a switch — turn them all
+`.claude/skills/` holds 34 skills — website design, website building, and
+workflow skills. When you build a website, you MUST use every skill that
+applies to that website. Each skill is a switch — turn them all
 on. Do not pick the easy ones. Do not skip the hard ones. Do not say a skill
 "doesn't apply" without checking where it applies — find where it applies
 and use it. A website that uses all of them is professional, classy, and
@@ -39,15 +39,12 @@ paying clients. Nothing is compromised.**
    work is planned, built, checked, and finished.
 5. **Build the website** — design first, then build, then verify. Real
    content only (see the hard rules below).
-6. **Verify with the verification skills** — `rankio_website_verification`
-   and `verification-before-completion`. Check the finished website at real
-   widths, on a real phone view, against every applicable skill. If a skill
-   has no visible effect, the website is not finished.
+6. **Verify with `verification-before-completion`.** Check the finished
+   website at real widths, on a real phone view, against every applicable
+   skill. If a skill has no visible effect, the website is not finished.
 
 ## Hard rules — never break these, for any client
 
-- **No "Get your free audit" button — ever.** Not in the header, not on any
-  page, not in any form. This is vetoed permanently.
 - **No fake anything.** No invented results, reviews, testimonials, metrics,
   clients, numbers, or awards. Real content only — the client's real content.
   If content is missing, leave a clearly marked placeholder for the client

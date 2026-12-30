@@ -43,5 +43,3 @@
 ## References
 
 - [history.md](history.md) for the extraction record behind the method, with the commands run, the install-browser failures and the full omnirush.ai output inventory. Open it with `muse.read` when the extraction fails or a flag's behavior is unclear.
-
-- [~/memory/topics/rankio-website-final.md](~/memory/topics/rankio-website-final.md) for the RANKIO enhancement the extraction served. Open it with `muse.read` when the context of the first extraction matters.

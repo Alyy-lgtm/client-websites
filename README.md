@@ -1,7 +1,7 @@
 # Client Websites — every skill, tool, and instruction, no compromises
 
 A repo that collects **everything needed to build professional, classy,
-fully-optimized websites for clients** — all 43 skills, the 5 design tools,
+fully-optimized websites for clients** — all 34 skills, the 5 design tools,
 and the master instruction that Claude must follow **all** of them — so a
 client website is never a compromise.
 
@@ -18,23 +18,18 @@ website's own requirements.
 
 | Folder / file | What it is |
 |---|---|
-| `CLAUDE.md` | **Read first.** The master instruction: use EVERY skill, no skipping, no compromise. Plus the hard rules (no audit button, no fake content, no AI slop). |
-| `.claude/skills/` | 43 skills — website design, website building, video, and workflow skills. Claude Code reads `SKILL.md` files from here automatically and uses them by name. |
+| `CLAUDE.md` | **Read first.** The master instruction: use EVERY skill, no skipping, no compromise. Plus the hard rules (no fake content, no AI slop). |
+| `.claude/skills/` | 34 skills — website design, website building, and workflow skills. Claude Code reads `SKILL.md` files from here automatically and uses them by name. |
 | `tools/design-tools.md` | The 5 design tools — what each one is, and how to use it. |
 | `tools/website-design-skills.md` | 3 design skills + 2 tools from the video — Emil Kowalski, Impeccable, Taste (247), Figma MCP, Playwright. |
 
-## The skills (43)
+## The skills (34)
 
-**Website design (7):** `ui-skills`, `ui-ux-pro-max`, `hallmark`,
-`unslop`, `motionsites-web-builder`, `design_system_extraction`,
-`rankio_website_verification`.
+**Website design (6):** `ui-skills`, `ui-ux-pro-max`, `hallmark`,
+`unslop`, `motionsites-web-builder`, `design_system_extraction`.
 
 **Website build & motion:** `motionmaxxing`, `hyperframes`,
 `stage-type-motion`, `orbital`, `3dviz-pro-max`, `arena_html_animation_render`.
-
-**Video:** `make-the-film`, `earshot`, `brand_war_tweet_shorts`,
-`rankio_reels`, `ricksclips_shorts`, `in-this-town`, `video-shotcraft`,
-`private_ranking_videos`.
 
 **Workflow & quality:** `writing-plans`, `executing-plans`,
 `dispatching-parallel-agents`, `systematic-debugging`,
@@ -99,10 +94,6 @@ Skills + tools = Claude designs, builds, AND checks its own work.
 
 ## Notes
 
-- A skill is a method, not a machine: skills do not give Claude Code a GPU.
-  Video rendering still needs a GPU machine.
 - Big media files (videos, images, audio) and `.venv` / `.git` /
   `node_modules` folders were excluded to keep the repo clean. The skills'
   methods (SKILL.md + scripts + small references) are all here.
-- Earshot's Python environment (`.venv`) is not included — the skill's docs
-  and scripts are, but running Earshot tools needs its env installed.
