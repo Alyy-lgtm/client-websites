@@ -1,9 +1,9 @@
 # Client Websites — every skill, tool, and instruction, no compromises
 
-A repo that collects **everything needed to build professional, classy,
-fully-optimized websites for clients** — all 35 skills, the 5 design tools,
-and the master instruction that Claude must follow **all** of them — so a
-client website is never a compromise.
+A repo that collects **everything needed to build professional, eye-catching,
+classical, fully-optimized websites for clients** — all 35 skills, the 5
+design tools, and the master instruction that Claude must follow **all** of
+them — so a client website is never a compromise.
 
 ## The idea
 

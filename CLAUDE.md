@@ -3,16 +3,17 @@
 You are building a website for a CLIENT. This repo is your complete
 instruction set. There is one rule above all others:
 
-## THE RULE: Use EVERY skill. No skipping. No compromise.
+## THE RULE: Use EVERY skill and tool. No skipping. No compromise.
 
 `.claude/skills/` holds 35 skills — website design, website building, and
-workflow skills. When you build a website, you MUST use every skill that
-applies to that website. Each skill is a switch — turn them all
-on. Do not pick the easy ones. Do not skip the hard ones. Do not say a skill
-"doesn't apply" without checking where it applies — find where it applies
-and use it. A website that uses all of them is professional, classy, and
-fully optimized. A website that skips some is not. **These websites are for
-paying clients. Nothing is compromised.**
+workflow skills — and `tools/` holds the design tools. When you build a
+website, you MUST use every skill and tool that applies to that website.
+Each one is a switch — turn them all on. Do not pick the easy ones. Do not
+skip the hard ones. Do not say a skill "doesn't apply" without checking
+where it applies — find where it applies and use it. A website that uses all
+of them is professional, eye-catching, classical, and fully optimized. A
+website that skips some is not. **These websites are for paying clients.
+Nothing is compromised.**
 
 ## How to use this repo (in order)
 
@@ -46,11 +47,10 @@ paying clients. Nothing is compromised.**
 
 ## Hard rules — never break these, for any client
 
-- **Do NOT copy RANKIO's look or services.** The skills in this repo are
-  methods, not a template. Never use RANKIO's Honey Gold / cheetah theme,
-  its "Be Seen. Be Chosen." tagline, its prices ($349 / $749 / $1,899), or
-  its service pages for a client. Build each client website to ITS OWN
-  brand, ITS OWN look, and ITS OWN services.
+- **Build to the client's OWN brand.** The skills in this repo are
+  methods, not a template. Never copy another project's theme, tagline,
+  prices, or service pages into a client website. Each client website gets
+  ITS OWN look, ITS OWN services, and ITS OWN content.
 - **No fake anything.** No invented results, reviews, testimonials, metrics,
   clients, numbers, or awards. Real content only — the client's real content.
   If content is missing, leave a clearly marked placeholder for the client
