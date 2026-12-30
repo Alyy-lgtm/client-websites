@@ -1,0 +1,22 @@
+name: antigravity
+title: Antigravity
+description: Install, sign in to and run Google Antigravity on this machine for code and website review work, without burning the weekly Starter quota.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:01a271ae-3aef-7c3f-a146-f972f08ea343
+  - message:55f3112b-c8e6-d749-a8d3-7b57053ebc80
+  - message:01a271bb-8c1a-71b7-8af8-14675ae2d350
+  - message:c2eac0ca-129d-4277-8292-b8d38949a9d0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, every Antigravity run starts with a quota check, no run is attempted while the weekly Starter quota is at 0 percent, and no install, sign in or review step is repeated from a dead route. If no Antigravity run happens in the window the result is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: Antigravity was installed, signed in and used for the first time on 2026-12-13 and 2026-12-14 through trial and error. The documented install routes are dead, the first sign in code timed out and was spent, headless mode failed with zero output until a permissions flag was added, and one high effort full site review consumed the entire weekly Starter quota, which blocked the implementation run the user had explicitly ordered. Skill search shows no Antigravity skill and the closest matches are generic code review skills that cover none of the install, sign in or quota behaviour. This skill turns the proven routes and the quota guard into a reusable method, so the next run does not repeat the dead ends or burn a week of quota in one review.
+  review_after: 2027-01-13T06:37:00.000000+00:00
+  reviewed_at: 2026-12-14T06:37:00.000000+00:00
+  run_id: sirun_20261214_antigravity

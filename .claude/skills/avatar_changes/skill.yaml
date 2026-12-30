@@ -1,0 +1,22 @@
+name: avatar_changes
+title: Avatar Changes
+description: Change the assistant avatar from a user reference image, with visible options, a verified set and a hard stop on blocked images.
+category: Learning and customization
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:01a27204-17b5-7905-9d17-c84cb5c427be
+  - message:01a2720b-d6ae-7e0f-b030-f80ca6f0b51a
+  - message:01a27212-6884-7767-8e9a-61325494965c
+  - message:01a2720e-a511-7695-a47c-0eb33ae20c17
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days every avatar change is verified before it is announced, no blocked image is retried after an integrity failure, and no avatar share card is sent. If no avatar change happens in the window the result is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: The avatar changes of 2026-12-14 repeated the same failures in one night. The choice picker showed blank tiles on the user phone until the options were sent as plain image attachments, one laptop swap failed integrity check and was then retried through edit, fresh create and other photos of the same laptop, and a background handoff sent an avatar share card against the user standing no from 2026-12-11. Skill search shows no avatar skill. This skill turns the proven option flow, the verify before announce step, the integrity failure stop rule and the share card ban into a reusable method, so the next avatar change does not repeat the retries or the card.
+  review_after: 2027-01-13T06:37:00.000000+00:00
+  reviewed_at: 2026-12-14T06:37:00.000000+00:00
+  run_id: sirun_20261214_avatar_changes

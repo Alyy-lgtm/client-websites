@@ -1,0 +1,30 @@
+name: brand_war_tweet_shorts
+title: Brand War Tweet Shorts
+description: Build a brand war tweet meme Short with a pixel real tweet card, a full frame reaction and a settled frame audit before delivery.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:b45db0e2
+  - message:a6450d09
+  - message:bfb56772
+  - message:74c1a478
+  - message:cb0be1d6
+  - message:1f7c5c98
+  - message:6d998e0b
+  - message:c8da37f3
+  - message:914a5209
+  - message:b0afc75e
+  - message:f3f0d91c
+  - message:944c912a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, brand war tweet Short deliveries show zero user caught defects of the audited kinds (black gap, blurred bars, cropped reaction, wrong badge or profile picture, unofficial logo, repeated heading, channel tag, spelling error, synthetic sound) and reach approval in fewer versions than the baseline sequence that reached LEGO v10 and Duolingo v6 in about a day. If no such Short is produced in the window the result is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: The window shows one repeated failure shape in the brand war tweet meme lane. A cartoon card was rejected at message:b45db0e2 and the first top three cards were rejected as AI slop at message:a6450d09 before the pixel real renderer was approved at message:bfb56772. The same heading on both beats and a channel tag were corrected at message:74c1a478, synthetic sound was rejected at message:cb0be1d6, a reaction cut at the edge was corrected at message:1f7c5c98, reply target logic at message:6d998e0b, user spotted blurred bars, text profile pictures and a wrong gold badge at message:c8da37f3, then a black gap and unofficial logos at message:914a5209, and repeated reactions at message:b0afc75e. The reference lock at message:f3f0d91c and message:944c912a already sits in memory, yet defects recurred after it, so restating preferences is not the fix. Skill search shows no tweet meme or brand war Shorts skill, and the closest matches are the adjacent rankio_reels and ricksclips_shorts production skills plus generic social performance guidance, none of which covers this lane. This skill turns the proven card spec, reaction staging, timing and sound rules into an operational method whose counterfactual lever is the mandatory settled frame audit of every beat before any claim of checking, which would have caught the gap, bars, badge, profile picture and crop defects the user instead caught on a phone. The remaining window evidence needed no proposal. Scheduled jobs all succeeded with zero failures, the three managed learned skills are inside their measurement windows with no retire signal, and the delegated and tool failures carry only tool and call identifiers or runtime browser session lifecycle errors with no fixable method pattern.
+  review_after: 2027-01-10T20:10:20.773835+00:00
+  reviewed_at: 2026-12-11T20:10:20.773835+00:00
+  run_id: sirun_72596ea1ccc94a0ba4e7a22e7c8481c0

@@ -1,0 +1,22 @@
+name: arena_html_animation_render
+title: Render Arena HTML Animations to Video
+description: Render a standalone HTML animation from arena.ai to a 9:16 test MP4 by probing it for console errors first and stepping its renderAtFrame API in headless Chrome.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/workspace/RicksClips/stickman-arena/WORKLOG.md
+  - ~/dreams/alignment/topics/simply-animated-stickman.md
+  - message:01a29e3b-b678-7be8-bc63-89b758c6dc65
+  - message:01a29e3b-b75d-7007-8aa7-4232fe88ca6b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days every arena HTML animation render probes console errors before rendering, never runs the HyperFrames CLI on a standalone player, renders locally through window.renderAtFrame, screenshots only the animation SVG, pads to 1080 by 1920 without cropping or stretching, delivers visual only with the sound limit stated, and draws no user report of a frozen character the probe would have caught. If no such render happens in the window the result is inconclusive rather than a failure.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-22 Alyy sent Iggy to arena.ai for two stickman HTML animations from one battle chat and asked for test renders of both so he could pick. The HyperFrames CLI failed on the first page with COMPOSITION_ZERO_DURATION because the pages are standalone players with no data-composition-id, no data-duration, no GSAP timeline and no autoplay, and the proven route was the window.renderAtFrame API the pages themselves export, with headless Chrome screenshots of the #art SVG plus ffmpeg. A console probe before rendering proved the two versions were different in kind: Full Max animates fully with one defect, a console label that never flips because setAttr sets an attribute literally named textContent, while Luna Max throws a fatal error on every frame because no element with id camera exists, so Pip never moves and only the sky and flower animate. Rendering without the probe would have silently produced a frozen video. Kaggle GPU was first agreed and then corrected in the same turn because it does not speed headless Chrome frame capture. No existing skill covers this method: hyperframes covers only the CLI route for compositions, stage-type-motion authors films with its own engine, and ricksclips_shorts covers Blender 3D renders. This skill turns the proven fetch, probe, render and QC steps into a reusable method so the next arena code renders the same way.'
+  review_after: 2027-01-22T02:35:00.000000+00:00
+  reviewed_at: 2026-12-23T02:35:00.000000+00:00
+  run_id: sirun_20261223_arena_html_render
