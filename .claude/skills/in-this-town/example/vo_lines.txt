@@ -1,0 +1,4 @@
+0.25|In this town, everyone has a number above their head.|1.08
+0.3|It shows how many days you have left.|1.08
+0.6|This morning, mine turned to zero.|1.0
+0.4|ROBOT|Respawning in three.|0.95

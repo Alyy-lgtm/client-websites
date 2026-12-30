@@ -1,0 +1,24 @@
+name: mascot_cutout_repair
+title: Mascot Cutout Repair
+description: Repair background-removed mascot cutouts so bright scenes show no eaten eyes, interior holes or gap blobs, and check every mascot asset before it is packaged.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/AGENTS.md
+  - msg-01a25293
+  - msg-01a252d8
+  - msg-01a255cc
+  - message:e1b13e1e-3d18-4a4d-bb40-4534ba625678
+  - message:01a28c19-46fb-711a-8363-4a1068d68fb8
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Within 30 days every mascot cutout is composited on magenta before use, no reel or page is rejected for an eaten eye, interior hole, halo piece or gap blob that the repair steps cover, and no mascot package ships with an image that was not viewed first
+    window_days: 30
+  needs_review: false
+  rationale: 'The Total Forge reel window shows repeated cutout defects that only surfaced on bright backgrounds: rocket sparkles patch and ghost hologram noted in msg-01a25293, black blob behind ear on bright lime in msg-01a252d8, and arm-torso gap blob with eaten eye and halo pieces rebuilt from originals and magenta-verified in msg-01a255cc. The proven repair is recorded in ~/AGENTS.md as plain rembg without matting plus alpha ramp plus RGB from the original plus scipy hole fill plus gap blob kill plus magenta verification, with ImageDraw.floodfill known to silently no-op. No existing skill covers this method, so codifying it as a managed skill prevents rediscovery and stops bright-scene rejections. On 2026-12-19 a mascot asset package was built from filenames without viewing the images and shipped a purple dinosaur as the poses and an orange dinosaur as the logo, which Alyy caught, so the skill now also carries the view-every-asset-before-packaging rule.'
+  review_after: 2027-01-07T14:15:28.898432+00:00
+  reviewed_at: 2026-12-19T04:57:00.000000+00:00
+  run_id: sirun_20261219_mascot_cutout_repair

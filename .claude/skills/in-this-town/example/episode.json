@@ -1,0 +1,18 @@
+{
+  "title": "In This Town - The Number",
+  "voice": "am_fenrir",
+  "music": null,
+  "music_cut_word": 23,
+  "yellow": ["number", "days", "zero", "respawning", "three"],
+  "shots": [
+    {"id": "s1", "word": 0},
+    {"id": "s2", "word": 10},
+    {"id": "s3", "word": 18},
+    {"id": "s4", "word": 24}
+  ],
+  "sfx": [
+    {"sound": "boom", "word": 23},
+    {"sound": "drone", "word": 24, "offset": -0.3},
+    {"sound": "glitch", "word": 24, "offset": -0.1}
+  ]
+}

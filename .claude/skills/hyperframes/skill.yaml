@@ -1,0 +1,5 @@
+name: hyperframes
+title: HyperFrames
+description: Render HTML compositions to MP4 video with the HyperFrames CLI that is already installed and used by earlier productions on this machine.
+category: Creation
+include_in_prompt: false
