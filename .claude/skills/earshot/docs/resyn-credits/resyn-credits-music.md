@@ -1,0 +1,28 @@
+# Resyn credits — Music and orchestral percussion — drums, timpani, gongs, cymbals, brass
+
+24 recordings across 8 designs. Every recording is CC0 1.0 (public domain). Each line is one variation of one design: `design (n)` — the title, author, source URL and licence evidence exactly as originally credited. No audio ships with earshot; each model is numbers analysed from the recording named here.
+
+- `cymbal/reverse` (1): "Reversed Crash Cymbal" by TheEndOfACycle, https://freesound.org/people/TheEndOfACycle/sounds/674291, CC0 1.0 (public domain dedication)
+- `bass_drum/orchestral` (1): "bdrum3_fff_1.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `bass_drum/orchestral` (2): "bdrum_ff_1.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `bass_drum/orchestral` (3): "bdrum_fff_1.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `bass_drum/orchestral` (4): "bdrum_f_1.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `timpani/hit` (1): "Timpani1D_hit_v5_rr1_main.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `timpani/hit` (2): "Timpani2_Hit_v4_rr1_Sum.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `timpani/hit` (3): "Timpani5_Hit_v4_rr1_Sum.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `gong/hit` (1): "gong_2_mp.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `gong/hit` (2): "gong_mf.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `gong/hit` (3): "gong_2_f.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `cymbal/orchestral` (1): "cymbal_crash1_mp2.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `cymbal/orchestral` (2): "cymbal_crash1_mf1.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `cymbal/orchestral` (3): "cymbal_crash1_ff2.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `roll/timpani` (1): "Timpani4_Roll_v5_rr1_Sum.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `roll/timpani` (2): "Timpani5_Roll_v4_rr1_Sum.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `roll/drum` (1): "bassdrum_cresc_short.wav" by Versilian Community Sample Library, https://github.com/sgossner/VCSL, CC0 1.0 (github.com/sgossner/VCSL LICENSE and README)
+- `roll/drum` (2): "bdrum_roll1.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `brass/low` (1): "Tuba3_sus_D#1_v3_rr1_Mid.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `brass/low` (2): "Tuba3_sus_F1_v3_rr1_Mid.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `brass/low` (3): "Tuba3_sus_A#1_v3_rr1_Mid.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `brass/low` (4): "MOHorn_sus_C1_v3_1.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `brass/low` (5): "tenortbn_sus_D#1_v3_1.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
+- `brass/low` (6): "MOHorn_sus_G1_v3_1.wav" by vsco, https://github.com/sgossner/VSCO-2-CE, CC0 1.0 (github.com/sgossner/VSCO-2-CE LICENSE and Readme.txt)
