@@ -23,7 +23,10 @@ paying clients. Nothing is compromised.**
 2. **Read the design skills** — `ui-skills`, `ui-ux-pro-max`, `hallmark`,
    `unslop`, `design_system_extraction`. That is how the website looks:
    professional, classy, never AI slop. Use `tools/design-tools.md` for the
-   design tools (Astryx, Hairline, Unslop, Hallmark, 21st.dev).
+   design tools (Astryx, Hairline, Unslop, Hallmark, 21st.dev) and
+   `tools/website-design-skills.md` for the video's 3 design skills + 2
+   tools (Emil Kowalski, Impeccable, Taste 247, Figma MCP, Playwright) —
+   design it, build it, and check it in a real browser.
 3. **Read the build skills** — `motionsites-web-builder`, `motionmaxxing`,
    `hyperframes`, `stage-type-motion`, `orbital`. That is how the website is
    built and how it moves.

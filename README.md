@@ -21,6 +21,7 @@ website's own requirements.
 | `CLAUDE.md` | **Read first.** The master instruction: use EVERY skill, no skipping, no compromise. Plus the hard rules (no audit button, no fake content, no AI slop). |
 | `.claude/skills/` | 43 skills — website design, website building, video, and workflow skills. Claude Code reads `SKILL.md` files from here automatically and uses them by name. |
 | `tools/design-tools.md` | The 5 design tools — what each one is, and how to use it. |
+| `tools/website-design-skills.md` | 3 design skills + 2 tools from the video — Emil Kowalski, Impeccable, Taste (247), Figma MCP, Playwright. |
 
 ## The skills (43)
 
@@ -62,6 +63,23 @@ website's own requirements.
    widths.
 5. **21st.dev** — UI component catalog: search themes and templates,
    retrieve component code, then build with it.
+
+## From the video: 3 design skills + 2 tools
+
+From "3 skills + 2 tools that make Claude build websites that look
+pro-designed" (Peter Griffin AI) — full detail in
+`tools/website-design-skills.md`:
+
+- **Emil Kowalski's design skills** (ex-Vercel, ex-Linear) — the small
+  details that make a website feel polished, like smooth animations.
+- **Impeccable** — a real design vocabulary (layout, typography, color,
+  polish) that flags the usual AI design tells.
+- **Taste (247)** — built from a study of 247 real websites: pick an art
+  direction, use real photos from open archives, check in a real browser.
+- **Figma MCP** — Claude reads Figma designs and turns them into code.
+- **Playwright** — Claude opens the site in a real browser and tests it.
+
+Skills + tools = Claude designs, builds, AND checks its own work.
 
 ## How Claude uses it
 
